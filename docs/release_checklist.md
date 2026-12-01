@@ -7,7 +7,7 @@ This project remains under the sole authorship of **Cyril James Lunzaga**. Publi
 In PowerShell, from the existing project directory:
 
 ```powershell
-cd "E:\Machine Learning\The Purchasing Power Trap"
+# Run these commands from the repository root.
 git status --short --branch
 git remote -v
 ```
